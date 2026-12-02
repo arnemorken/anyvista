@@ -1,5 +1,8 @@
 [![CodeQL](https://github.com/arnemorken/anyvista/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/arnemorken/anyvista/actions/workflows/codeql-analysis.yml)
 
+anyVista has been superseeded by a new system that will soon be uploaded to GitHub.
+This page will then be archived.
+
 # anyVista <img src="balanselogo_85x95.png" align="right">
 
 anyVista is a Javascript/PHP library that can view, manage and persist data as lists and/or items, and which will greatly simplify building content-rich websites and apps.
